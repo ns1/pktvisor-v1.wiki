@@ -3,6 +3,7 @@
 $ cd pktvisor/
 $ git checkout develop
 $ vim Makefile [make sure version is right]
+$ vim debian/changelog [add entry]
 $ git checkout master
 $ git merge develop
 $ make release
