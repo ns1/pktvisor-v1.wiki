@@ -1,7 +1,10 @@
-First, make sure version number is correct, then merge develop to master. Then:
 
 ```
 $ cd pktvisor/
+$ git checkout develop
+$ vim Makefile [make sure version is right]
+$ git checkout master
+$ git merge develop
 $ make release
 $ cd ..
 $ cp pktvisor-N.tar.bz2 ~/deb
