@@ -1,3 +1,4 @@
+First, make sure version number is correct, then merge develop to master. Then:
 
 ```
 $ cd pktvisor/
