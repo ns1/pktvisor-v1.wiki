@@ -15,6 +15,7 @@ $ cd ~/deb
 $ tar -jxvf pktvisor-N.tar.bz2
 $ cd pktvisor-N
 $ dpkg-buildpackage -us -uc -b
+---
 $ cd ~/workspace/pktvisor
 $ git checkout develop
 ```
