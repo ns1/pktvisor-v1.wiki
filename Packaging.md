@@ -7,13 +7,14 @@ $ vim debian/changelog [add entry]
 $ git checkout master
 $ git merge develop
 $ make release
+$ git push --tags
 $ cd ..
 $ cp pktvisor-N.tar.bz2 ~/deb
 $ cd ~/deb
+---
 $ tar -jxvf pktvisor-N.tar.bz2
 $ cd pktvisor-N
 $ dpkg-buildpackage -us -uc -b
 $ cd ~/workspace/pktvisor
-$ git push --tags
 $ git checkout develop
 ```
